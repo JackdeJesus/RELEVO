@@ -1,0 +1,32 @@
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Entornos virtuales
+
+venv/
+.venv/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Configuración privada
+.streamlit/secrets.toml
+
+# Archivos temporales
+*.log
+# Credenciales y archivos locales
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+client_secret*.json
+service-account*.json
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,12 @@
+#MainMenu, footer { visibility: hidden; }
+[data-testid="stAppViewBlockContainer"] { max-width: 990px; padding: 2.8rem 2rem 4rem; }
+.relevo-hero { position: relative; overflow: hidden; border-radius: 24px; padding: 2rem 2.5rem; background: #204C40; color: #fff; margin-bottom: 1.1rem; }
+.relevo-hero::after { content: ""; position: absolute; right: -55px; top: -115px; width: 320px; height: 320px; border: 1px solid #ffffff32; border-radius: 36%; transform: rotate(30deg); box-shadow: 0 0 0 34px #ffffff0d, 0 0 0 68px #ffffff0a; pointer-events: none; }
+.relevo-mark { color: #D6A344; font-weight: 800; letter-spacing: .22em; font-size: .78rem; }
+.relevo-hero h1 { color: white; font-size: clamp(1.9rem, 4.5vw, 3.35rem); line-height: 1.05; letter-spacing: -.045em; max-width: 560px; padding: .7rem 0 .45rem; }
+.relevo-hero p { color: #E0EBE4; margin: .5rem 0 0; max-width: 510px; }
+.relevo-steps { display: flex; gap: .55rem; flex-wrap: wrap; margin-bottom: .6rem; }
+.relevo-steps span { background: #fff; padding: .45rem .8rem; border-radius: 30px; font-size: .85rem; }
+.relevo-steps .current { background: #E0EBE4; color: #204C40; font-weight: 750; }
+[data-testid="stForm"], [data-testid="stVerticalBlockBorderWrapper"] { background: white; border-radius: 16px; }
+@media (max-width: 550px) { [data-testid="stAppViewBlockContainer"] { padding: 1.5rem 1rem 3rem; } .relevo-hero { padding: 1.45rem; } }
